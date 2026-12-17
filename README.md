@@ -1,9 +1,14 @@
 # MarketSentry by VanWest — Official Remote MCP Server
 
+[![MarketSentry by VanWest MCP connector](https://glama.ai/mcp/connectors/com.vanwestpartners/marketsentry/badges/score.svg)](https://glama.ai/mcp/connectors/com.vanwestpartners/marketsentry)
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=MarketSentry%20by%20VanWest&connectorUrl=https%3A%2F%2Fmarketsentry.vanwestpartners.com%2Fapi%2Fv1%2Fmcp)
+[![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.vanwestpartners%2Fmarketsentry-0ea5e9)](https://registry.modelcontextprotocol.io/v0/servers?search=com.vanwestpartners/marketsentry)
+
 > Live U.S. self-storage market intelligence, trade-area comps, fake-anchor pricing audits, construction supply pipelines, and operator PMS/website tech-stack intel over Streamable HTTP MCP.
 
 - **Remote MCP Endpoint:** `https://marketsentry.vanwestpartners.com/api/v1/mcp` *(Streamable HTTP, MCP `2025-03-26`, CORS enabled)*
 - **Official MCP Registry:** `com.vanwestpartners/marketsentry` (`https://registry.modelcontextprotocol.io`)
+- **Glama Connector Listing (Rated `A`):** [glama.ai/mcp/connectors/com.vanwestpartners/marketsentry](https://glama.ai/mcp/connectors/com.vanwestpartners/marketsentry) — browse tools, inspect schema quality, or test live in [MCP Inspector](https://glama.ai/mcp/inspector)
 - **Discovery Manifest:** `https://marketsentry.vanwestpartners.com/.well-known/mcp/server-card.json`
 - **Web Platform & Interactive Explorer:** [marketsentry.vanwestpartners.com](https://marketsentry.vanwestpartners.com/)
 - **Developer Docs & Cardless Sandbox Keys:** [marketsentry.vanwestpartners.com/developers](https://marketsentry.vanwestpartners.com/developers)
