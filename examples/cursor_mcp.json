@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "marketsentry": {
+      "url": "https://marketsentry.vanwestpartners.com/api/v1/mcp"
+    }
+  }
+}
