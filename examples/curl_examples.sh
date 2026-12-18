@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Live smoke examples for the MarketSentry by VanWest Remote MCP Server.
+# Live smoke examples for the StorageMarketData Remote MCP Server.
 # Requires no API key for all 24 public read-only tools.
 set -eu
 
-ENDPOINT="https://marketsentry.vanwestpartners.com/api/v1/mcp"
+ENDPOINT="https://storagemarketdata.com/api/v1/mcp"
 
 echo "=== 1. List public tools ==="
 curl -sS -X POST "$ENDPOINT" \

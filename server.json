@@ -1,18 +1,26 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.vanwestpartners/marketsentry",
-  "title": "MarketSentry by VanWest",
-  "description": "US self-storage pricing, comps, fake-anchor audits, supply & operator intel MCP (24 public + 3 API-key tools).",
+  "name": "com.storagemarketdata/storagemarketdata",
+  "title": "StorageMarketData",
+  "description": "US self-storage market data: competitor online rates, promotions, comps, supply pipeline.",
   "version": "1.0.0",
-  "websiteUrl": "https://marketsentry.vanwestpartners.com/",
+  "websiteUrl": "https://storagemarketdata.com/developers",
   "repository": {
-    "url": "https://github.com/vanwestpartners/marketsentry-mcp",
+    "url": "https://github.com/storagemarketdata/storagemarketdata-mcp",
     "source": "github"
   },
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://marketsentry.vanwestpartners.com/api/v1/mcp"
+      "url": "https://storagemarketdata.com/api/v1/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Optional. Needed only for forecast_market_rates, underwrite_trade_area, and get_fms_discovery_leads. Free sandbox key: POST /api/v1/keys/sandbox.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
     }
   ]
 }

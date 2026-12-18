@@ -1,8 +1,8 @@
 {
   "servers": {
-    "marketsentry": {
+    "storagemarketdata": {
       "type": "http",
-      "url": "https://marketsentry.vanwestpartners.com/api/v1/mcp"
+      "url": "https://storagemarketdata.com/api/v1/mcp"
     }
   }
 }
