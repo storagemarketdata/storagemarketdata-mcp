@@ -4,6 +4,8 @@
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.storagemarketdata%2Fstoragemarketdata-0ea5e9)](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.storagemarketdata/storagemarketdata)
 [![Glama Connector](https://img.shields.io/badge/Glama-MCP_Connector-6366f1)](https://glama.ai/mcp/connectors/com.storagemarketdata/storagemarketdata)
 [![StorageMarketData MCP connector](https://glama.ai/mcp/connectors/com.storagemarketdata/storagemarketdata/badges/score.svg)](https://glama.ai/mcp/connectors/com.storagemarketdata/storagemarketdata)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-storagemarketdata-storagemarketdata-mcp-406bfaee/badge.svg)](https://www.tensorblock.co/mcp/servers/github-storagemarketdata-storagemarketdata-mcp-406bfaee)
+
 
 > Daily U.S. self-storage pricing, move-in promotions, trade-area comps, fake-anchor strikethrough audits, development pro formas, facility valuations, construction supply pipelines, and operator PMS/website tech-stack intelligence over Streamable HTTP MCP (**45 live zero-auth MCP tools** + **3 API-key underwriting, forecasting & discovery tools**).
 
