@@ -2,12 +2,25 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.storagemarketdata/storagemarketdata",
   "title": "StorageMarketData",
-  "description": "US self-storage market data: competitor online rates, promotions, comps, supply pipeline.",
-  "version": "1.0.0",
+  "description": "Daily US self-storage rates, promos, comps, valuation, supply pipeline & PMS intel (45 MCP tools).",
+  "version": "1.1.0",
   "websiteUrl": "https://storagemarketdata.com/developers",
+  "icons": [
+    {
+      "src": "https://storagemarketdata.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://storagemarketdata.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/storagemarketdata/storagemarketdata-mcp",
-    "source": "github"
+    "source": "github",
+    "id": "1501171990"
   },
   "remotes": [
     {
@@ -16,7 +29,7 @@
       "headers": [
         {
           "name": "X-API-Key",
-          "description": "Optional. Needed only for forecast_market_rates, underwrite_trade_area, and get_fms_discovery_leads. Free sandbox key: POST /api/v1/keys/sandbox.",
+          "description": "Optional. 45 live tools work with zero auth. Pass a free $0 Sandbox key (POST /api/v1/keys/sandbox) or paid key to unlock forecast_market_rates, underwrite_trade_area, get_fms_discovery_leads, and higher row limits.",
           "isRequired": false,
           "isSecret": true
         }
